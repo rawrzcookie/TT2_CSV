@@ -42,6 +42,7 @@ Aura_Nightshade,3,Aura,HelmetBoost,None,0.0992,5,0.9,0.58,1.145,FALSE,Nightshade
 Aura_Ringleader,3,Aura,HelmetBoost,None,0.0992,5,0.9,0.58,1.145,FALSE,Ringleader
 Aura_MoltenGold,3,Aura,HelmetBoost,None,0.0992,5,0.9,0.58,1.145,FALSE,MoltenGold
 Aura_Tortoise,3,Aura,HelmetBoost,None,0.0992,5,0.9,0.58,1.145,FALSE,Tortoise
+Aura_Demolition,3,Aura,HelmetBoost,None,0.0992,5,0.9,0.58,1.145,FALSE,Demolition
 Aura_BoneTribe,4,Aura,HelmetBoost,None,0.3968,20,0.9,0.58,1.145,FALSE,BoneTribe
 Aura_Samurai,4,Aura,HelmetBoost,None,0.3968,20,0.9,0.58,1.145,FALSE,Samurai
 Aura_Chakram,4,Aura,HelmetBoost,None,0.3968,20,0.9,0.58,1.145,FALSE,Chakram
@@ -308,6 +309,7 @@ Hat_Chef,3,Hat,SwordAttackDamage,None,0.34224,5,0.9,0.58,1.14,FALSE,Chef
 Hat_Frog,3,Hat,SwordAttackDamage,None,0.34224,5,0.9,0.58,1.14,FALSE,Frog
 Hat_Orca,3,Hat,SwordAttackDamage,None,0.34224,5,0.9,0.58,1.14,FALSE,Orca
 Hat_Eyeball,3,Hat,SwordAttackDamage,None,0.34224,5,0.9,0.58,1.14,FALSE,Eyeball
+Hat_Demolition,3,Hat,SwordAttackDamage,None,0.34224,5,0.9,0.58,1.14,FALSE,Demolition
 Hat_HighTecLightning,4,Hat,SwordAttackDamage,None,1.36896,20,0.9,0.58,1.14,FALSE,HighTecLightning
 Hat_Skulls,4,Hat,SwordAttackDamage,None,1.36896,20,0.9,0.58,1.14,FALSE,Skulls
 Hat_EarthRogue,4,Hat,SwordAttackDamage,None,1.36896,20,0.9,0.58,1.14,FALSE,EarthRogue
@@ -364,6 +366,7 @@ Slash_PetQueen,3,Slash,PetDamage,None,0.29264,5,0.9,0.58,1.14,FALSE,PetQueen
 Slash_Sandstone,3,Slash,PetDamage,None,0.29264,5,0.9,0.58,1.14,FALSE,Sandstone
 Slash_Druid,3,Slash,PetDamage,None,0.29264,5,0.9,0.58,1.14,FALSE,Druid
 Slash_PetGroomer,3,Slash,PetDamage,None,0.29264,5,0.9,0.58,1.14,FALSE,PetGroomer
+Slash_Demolition,3,Slash,PetDamage,None,0.29264,5,0.9,0.58,1.14,FALSE,Demolition
 Slash_DarkAlien,4,Slash,PetDamage,None,1.17056,20,0.9,0.58,1.14,FALSE,DarkAlien
 Slash_Samurai,4,Slash,PetDamage,None,1.17056,20,0.9,0.58,1.14,FALSE,Samurai
 Slash_FireKnight,4,Slash,PetDamage,None,1.17056,20,0.9,0.58,1.14,FALSE,FireKnight
@@ -580,6 +583,7 @@ Suit_Nightshade,3,Suit,GoldBoss,None,3.4968,5,0.9,0.58,1.145,FALSE,Nightshade
 Suit_StormSurfer,3,Suit,GoldBoss,None,3.4968,5,0.9,0.58,1.145,FALSE,StormSurfer
 Suit_MoltenGold,3,Suit,GoldBoss,None,3.4968,5,0.9,0.58,1.145,FALSE,MoltenGold
 Suit_Tortoise,3,Suit,GoldBoss,None,3.4968,5,0.9,0.58,1.145,FALSE,Tortoise
+Suit_Demolition,3,Suit,GoldBoss,None,3.4968,5,0.9,0.58,1.145,FALSE,Demolition
 Suit_Skulls,4,Suit,GoldBoss,None,13.9872,20,0.9,0.58,1.145,FALSE,Skulls
 Suit_Samurai,4,Suit,GoldBoss,None,13.9872,20,0.9,0.58,1.145,FALSE,Samurai
 Suit_FireKnight,4,Suit,GoldBoss,None,13.9872,20,0.9,0.58,1.145,FALSE,FireKnight
@@ -724,6 +728,7 @@ Weapon_StormSurfer,3,Weapon,CritDamage,None,1.488,5,0.9,0.58,1.145,FALSE,StormSu
 Weapon_Chef,3,Weapon,CritDamage,None,1.488,5,0.9,0.58,1.145,FALSE,Chef
 Weapon_MoltenGold,3,Weapon,CritDamage,None,1.488,5,0.9,0.58,1.145,FALSE,MoltenGold
 Weapon_SongBird,3,Weapon,CritDamage,None,1.488,5,0.9,0.58,1.145,FALSE,SongBird
+Weapon_Demolition,3,Weapon,CritDamage,None,1.488,5,0.9,0.58,1.145,FALSE,Demolition
 Weapon_DarkAlien,4,Weapon,CritDamage,None,5.952,20,0.9,0.58,1.145,FALSE,DarkAlien
 Weapon_Mech,4,Weapon,CritDamage,None,5.952,20,0.9,0.58,1.145,FALSE,Mech
 Weapon_WaterSorcerer,4,Weapon,CritDamage,None,5.952,20,0.9,0.58,1.145,FALSE,WaterSorcerer
@@ -1122,6 +1127,11 @@ Hat_Polar,1,Hat,RangedHelperDamage,None,0.1581,3,0.9,0.58,1.145,TRUE,Polar
 Suit_Polar,1,Suit,GoldAll,None,0.23715,3,0.9,0.58,1.14,TRUE,Polar
 Aura_Polar,1,Aura,HelmetBoost,None,0.02108,3,0.9,0.58,1.145,TRUE,Polar
 Slash_Polar,1,Slash,ClanShipDamage,None,0.067456,3,0.9,0.58,1.14,TRUE,Polar
+Weapon_Pine,1,Weapon,CritDamage,None,0.3162,3,0.9,0.58,1.145,TRUE,Pine
+Hat_Pine,1,Hat,RangedHelperDamage,None,0.1581,3,0.9,0.58,1.145,TRUE,Pine
+Suit_Pine,1,Suit,GoldAll,None,0.23715,3,0.9,0.58,1.14,TRUE,Pine
+Aura_Pine,1,Aura,HelmetBoost,None,0.02108,3,0.9,0.58,1.145,TRUE,Pine
+Slash_Pine,1,Slash,ClanShipDamage,None,0.067456,3,0.9,0.58,1.14,TRUE,Pine
 Weapon_Retaliator,5,Weapon,DamagePerSkillPoint,AllActiveSkillAmount,6.944,25,0.9,0.58,1.16,FALSE,Retaliator
 Weapon_DivineRetribution,5,Weapon,DamagePerATParticipation,DoomBonusDamage,6.944,25,0.9,0.58,1.16,FALSE,DivineRetribution
 Slash_DrunkenHammer,5,Slash,BeastBladeDamage,StageSkipMonsterSpawnChance,1.4632,25,0.9,0.58,1.15,FALSE,DrunkenHammer

@@ -37,6 +37,7 @@ ShadowCloneTitanSkip,Titan Skip for Shadow Clone,None,None,True,False,False,Fals
 ClanShipTitanSkip,Titan Skip for Clanship,None,None,True,False,False,False,False,False,0,False
 UltraDaggerTitanSkip,Titan Skip for Daggers,None,None,True,False,False,False,False,False,0,False
 GoldGunTitanSkip,Titan Skip for Gold Gun,None,None,True,False,False,False,False,False,0,False
+TitanSkipPerMultiCast,Titan Skip per active multicast (caps at 10),None,None,True,False,False,False,False,False,0,False
 StageSkip,Base Stage Skip,None,None,True,False,False,False,False,False,0,False
 PetAttackStageSkip,Stage Skip for Pets,None,None,True,False,False,False,False,False,0,False
 PetQTEStageSkip,Stage Skip for Lightning Burst / Flash Zip,None,None,True,False,False,False,False,False,0,False
@@ -179,6 +180,7 @@ CritBoostSkillShadowCloneDamage,Increases the Damage of Shadow Clone while Deadl
 CritChance,Increases the chance to score a critical hit.,None,None,True,False,True,False,False,False,0,False
 CritDamage,Increases the base damage done by critical hits.,Damage,None,False,False,False,False,False,False,0,False
 CritDamagePerSeasonDay,Increases the base damage done by critical hits per Transcendence Season Day,Damage,None,False,False,False,False,False,False,0,False
+CritDamagePerMultiCast,Increases the base damage done by critical hits per active multicast,None,None,False,False,False,False,False,False,0,False
 DailyTicketBoost,Increases the amount of clan tickets earned by a player,None,None,True,False,True,False,False,False,0,False
 DailyGemstoneCurrencyBoost,Increases the amount of Mystic Geodes earned by a player,None,None,True,False,True,False,False,False,0,False
 DamageOverTimeMaxAttacks,Unused,None,None,True,False,False,False,False,False,0,False

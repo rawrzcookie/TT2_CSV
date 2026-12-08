@@ -42,15 +42,6 @@ AdChest,tier3,RaidCard,None,0.400
 AdChest,tier3,PerkTicket,PerkTicket:10,0.050
 AdChest,tier3,PerkTicket,None,0.950
 AdChest,tier3,Alchemy,Alchemy:1,1.000
-AdChestFree,tier1,Diamonds,Diamonds:1,0.400
-AdChestFree,tier1,Diamonds,Diamonds:3,0.600
-AdChestFree,tier1,Equipment,Equipment:1,0.300
-AdChestFree,tier1,Equipment,None,0.700
-AdChestFree,tier1,Pet,PetsLvl1:1,0.050
-AdChestFree,tier1,Pet,None,0.950
-AdChestFree,tier1,PerkTicket,PerkTicket:10,0.010
-AdChestFree,tier1,PerkTicket,None,0.990
-AdChestFree,tier1,Alchemy,Alchemy:1,1.000
 AdChestDiamonds,tier1,Diamonds,Diamonds:5,0.850
 AdChestDiamonds,tier1,Diamonds,Diamonds:10,0.100
 AdChestDiamonds,tier1,Diamonds,Diamonds:20,0.050
